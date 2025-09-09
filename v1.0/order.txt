@@ -1,0 +1,10 @@
+User Details: 992401030008, Anwesha
+
+Option: Takeaway
+Price: Rs 270
+
+Order Details: 
+Tea : Quantity 1
+Paneer Kulcha : Quantity 1
+Egg Roll : Quantity 1
+Dosa Idli Sambhar Chutney : Quantity 1
